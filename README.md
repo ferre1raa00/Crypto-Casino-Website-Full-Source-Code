@@ -1,6 +1,7 @@
 # 🚀 REVIX – Crypto Gaming & Betting Platform
 
-### A Modern CS2 / CS:GO Inspired Crypto Gaming Website
+### A Modern CS2 / CS:GO Inspired Crypto Gaming Website (100$)
+- Full code
 
 🎮 Gaming | 💎 Crypto | 💰 Betting | 🚀 Project for Sale
 
