@@ -1,99 +1,84 @@
 # 🚀 REVIX – Crypto Gaming & Betting Platform
 
-\<p align="center">   \<img src="[https://revix.online](https://revix.online)" alt="REVIX Gaming Platform" /> \</p>
+### A Modern CS2 / CS:GO Inspired Crypto Gaming Website
 
-\<h3 align="center"> A Modern CS2 / CS\:GO Inspired Crypto Gaming Platform \</h3>
-
-\<p align="center">   🎮 Gaming · 💎 Crypto · 💰 Betting · 🚀 Business Opportunity \</p>
+🎮 Gaming | 💎 Crypto | 💰 Betting | 🚀 Project for Sale
 
 ---
 
 ## 🌐 Live Demo
 
-**Try the platform yourself:**
+Want to test the platform yourself?
 
-🔗 [https://revix.online](https://revix.online)
+🔗 https://revix.online
 
-Explore the interface, gaming experience, and available features.
+Explore the website, test the interface, and discover its gaming features.
 
 ---
 
 ## 💎 About REVIX
 
-REVIX is a modern crypto gaming platform inspired by popular CS\:GO gambling websites such as CSGOGem.
+REVIX is a modern crypto gaming platform inspired by popular CS:GO gambling websites such as CSGOGem.
 
-Designed with a sleek interface and gaming-focused experience, REVIX combines casino-style games, betting mechanics, and cryptocurrency integration into one platform.
+Featuring a sleek design, interactive games, and cryptocurrency integration, REVIX offers a complete gaming experience built for the online gaming community.
 
-The project is available for sale and offers an opportunity for developers, entrepreneurs, and gaming businesses looking to acquire an existing platform.
+The project is now available for sale.
 
 ---
 
 ## 🎮 Features
 
 - Modern and responsive gaming interface
-- Crypto deposit integration
-- User account system
-- Balance management
+- Cryptocurrency deposit integration
+- User accounts and profiles
+- Balance management system
 - Blackjack
 - Mines
 - Coinflip
 - Betting mechanics
-- User profile system
 - Rewards and promo codes
 - Backend API integration
 - Customizable branding and design
 
 ---
 
-## 💰 Cryptocurrency Integration
+## 💰 Crypto Integration
 
-The platform includes cryptocurrency payment integration designed to support deposits and balance management.
+Cryptocurrency payment integration for deposits and balance management.
 
-Payment functionality and supported currencies depend on the configured provider and deployment setup.
-
----
-
-## 🛠️ Technology Stack
-
-- PHP
-- JavaScript
-- HTML5
-- CSS3
-- Backend API
-- Cryptocurrency payment integration
-
----
-
-## 📸 Preview
-
-🌐 **Live Website:** [https://revix.online](https://revix.online)
-
-Visit the platform to explore the interface and gaming experience.
+Designed for crypto gaming environments with configurable payment functionality.
 
 ---
 
 ## 💼 Project for Sale
 
+Looking to launch your own crypto gaming platform?
+
 REVIX is available for purchase.
 
-A potential opportunity for anyone looking to acquire a crypto gaming website project and customize it for their own brand.
+A great opportunity for developers, entrepreneurs, and businesses looking to acquire an existing gaming website project.
 
-### What's Included
-
+**What's Included:**
 - Website source code
 - Frontend and backend
 - Gaming systems
 - User account functionality
-- Crypto payment integration code
-- Customization potential
+- Crypto integration code
+- Customization possibilities
 
-For pricing, additional details, or purchase inquiries, contact me directly.
+Contact me for pricing and additional information.
+
+---
+
+## 📸 Live Preview
+
+🌐 https://revix.online
+
+Visit the website and explore the platform yourself.
 
 ---
 
 ## ⚠️ Disclaimer
-
-This project is intended for demonstration, development, and potential commercial use.
 
 Any real-money gambling operation must comply with applicable laws, licensing requirements, age restrictions, and payment provider policies.
 
@@ -101,12 +86,10 @@ Any real-money gambling operation must comply with applicable laws, licensing re
 
 ## 📬 Contact
 
-Interested in purchasing REVIX or learning more about the project?
+Interested in purchasing REVIX?
 
-Feel free to reach out.
+Feel free to reach out for more information.
 
 ---
 
-\<p align="center">
-&#x20; \<b>REVIX – Build Your Next Crypto Gaming Business 🚀\</b>
-\</p>
+### 🚀 REVIX – Your Next Crypto Gaming Project
