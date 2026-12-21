@@ -87,8 +87,10 @@ Any real-money gambling operation must comply with applicable laws, licensing re
 
 ## 📬 Contact
 
-Interested in purchasing REVIX?
-Feel free to reach out : [t.me/ferre1raa](https://t.me/ferre1raa)
+Interested in purchasing REVIX? 
+
+Feel free to reach out :
+[t.me/ferre1raa](https://t.me/ferre1raa)
 contactoprofissionalferre1ra@gmail.com
 ---
 <img width="959" height="437" alt="roulette" src="https://github.com/user-attachments/assets/cc2dc8f2-55d3-4c0c-8671-015ad129351b" />
