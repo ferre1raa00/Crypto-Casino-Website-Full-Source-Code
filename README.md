@@ -89,6 +89,17 @@ Any real-money gambling operation must comply with applicable laws, licensing re
 
 Interested in purchasing REVIX?
 
+
+
+<img width="959" height="437" alt="roulette" src="https://github.com/user-attachments/assets/cc2dc8f2-55d3-4c0c-8671-015ad129351b" />
+<img width="959" height="436" alt="plinko" src="https://github.com/user-attachments/assets/f9dfb24e-200e-48fe-a910-97de043195b2" />
+<img width="959" height="437" alt="mines" src="https://github.com/user-attachments/assets/d40a7be7-56cc-49fc-b125-ee7160b877cf" />
+<img width="959" height="437" alt="coinflip" src="https://github.com/user-attachments/assets/b4dbe699-7f49-436e-ab14-bab681cff5f1" />
+<img width="959" height="437" alt="blackjack" src="https://github.com/user-attachments/assets/09de6dc8-c842-4e4c-aa2f-0cb85cb34cae" />
+<img width="959" height="436" alt="rewards-page" src="https://github.com/user-attachments/assets/64e9a051-8033-4cd8-bf12-f8121fcaa41e" />
+<img width="959" height="436" alt="fair" src="https://github.com/user-attachments/assets/10d1766c-cc59-4444-b3d6-c49de24f85c4" />
+<img width="959" height="433" alt="faq" src="https://github.com/user-attachments/assets/1fa4a62a-3d05-4985-bc2d-17ead3c2aa2f" />
+
 Feel free to reach out : [t.me/ferre1raa](https://t.me/ferre1raa)
 contactoprofissionalferre1ra@gmail.com
 ---
